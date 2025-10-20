@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    display: flex;
+    place-items: center;
+  
+}
+
+#root {
+    text-align: center;
+    lighting-color: aliceblue;
+}
+
+body {
+    background-color: rgb(180, 126, 64);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 77vh;
+    border: 100px groove rgb(75, 149, 199);
+    border-inline-color: rgb(185, 86, 101);
+}
